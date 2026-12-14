@@ -28,6 +28,13 @@
 ### Course Documentation
 - **Mahrenbach, L. (TUM).** *POL60402: Technology and Development — Hackathon Brief*. Technical University of Munich. — [Local PDF](file:///Users/ppzahnder/Git/techdevprojekt/Hackathon%20-%20Technology%20and%20development.pdf)
 
+### Digital Government Usability, Administrative Burden & Service Design Standards
+- **BMI & DigitalService des Bundes.** *Servicestandard für die digitale Verwaltung (Servicestandard 2.0 / DIN SPEC 66336 & OZSV)*. https://servicestandard.gov.de/ (accessed 2026-12-14).
+- **Government Digital Service (GDS), UK.** *Government Design Principles & GOV.UK Design System ("One Thing Per Page")*. https://www.gov.uk/guidance/government-design-principles and https://design-system.service.gov.uk/ (accessed 2026-12-14).
+- **Herd, P., & Moynihan, D. P. (2018).** *Administrative Burden: Policymaking by Other Means*. New York: Russell Sage Foundation.
+- **Initiative D21 & Technical University of Munich (TUM). (2024/2025).** *eGovernment MONITOR: Nutzung und Akzeptanz digitaler Verwaltungsangebote in Deutschland, Österreich und der Schweiz*. Berlin / Munich: Initiative D21 e.V. & TUM. https://initiatived21.de/publikationen/egovernment-monitor (accessed 2026-12-14).
+- **OECD. (2022).** *OECD Good Practice Principles for Public Service Design and Delivery in the Digital Age*. OECD Public Governance Policy Papers, No. 23. Paris: OECD Publishing. https://www.oecd.org/en/publications/oecd-good-practice-principles-for-public-service-design-and-delivery-in-the-digital-age_2ade500b-en.html (accessed 2026-12-14).
+
 ---
 
 ## 2. Legal & Statutory Sources (Germany)
