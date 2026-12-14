@@ -59,12 +59,11 @@
 > **Rule:** Per [.agents/rules/todos-in-hackathon-brief.md](file:///Users/ppzahnder/Git/techdevprojekt/.agents/rules/todos-in-hackathon-brief.md), **all future tasks, open research questions, and project TODOs are tracked here**.
 
 ### Completed Research Tasks
-- [x] Inspect `dashboard.digitale-verwaltung.de` (OZG-ID `10092`) to see which states/municipalities have implemented online *Wohngeld* best practices → [docs/06-efa-schleswig-holstein-and-bavaria.md](file:///Users/ppzahnder/Git/techdevprojekt/docs/06-efa-schleswig-holstein-and-bavaria.md).
+- [x] Inspect `dashboard.digitale-verwaltung.de` (OZG-ID `10092`) to see which states/municipalities have implemented online *Wohngeld* best practices → [docs/06-efa-schleswig-holstein-and-bavaria.md](file:///Users/ppzahnder/Git/techdevprojekt/docs/06-efa-schleswig-holstein-and-bavaria.md) & raw JSON (`EV-10`–`EV-14`).
 - [x] Compare **City of Munich** vs. **City of Lübeck** against the ADT/Fraunhofer FOKUS recommendations (including NRW's explainer-video benchmark; Hecht & Plomin, 2025, p. 39) → [docs/05-portal-benchmark-and-ux.md](file:///Users/ppzahnder/Git/techdevprojekt/docs/05-portal-benchmark-and-ux.md).
+- [x] Complete mobile visual check (`375px`) of `luebeck.de` (`lid=8938711`) and `serviceportal.gemeinsamonline.de`, and capture presentation-ready screenshots of Sozialplattform, Munich, and Lübeck → [evidence/README.md](file:///Users/ppzahnder/Git/techdevprojekt/evidence/README.md) (`EV-01`–`EV-09`).
 
 ### Open Tasks & Next Steps
 - [ ] **Stakeholder outreach (Hackathon Phase 2):** Contact City of Munich (*Fachbereich Wohngeld*), Sozialplattform, and/or local counseling centers (Caritas, *Sozialbürgerhäuser*) for firsthand problem & partnership insights (Mahrenbach, TUM, p. 2).
 - [ ] **Local Munich data check:** Research official City of Munich reports for Munich-specific *Wohngeld* recipient counts, backlogs, or local non-take-up estimates (flagged `[Unverified / Open for research]` in [docs/02-problem-and-data.md](file:///Users/ppzahnder/Git/techdevprojekt/docs/02-problem-and-data.md)).
-- [ ] **Product bet & AI-first scope:** Decide where an AI-first layer (conversational/voice pre-check, multilingual/Easy Language document-prep assistant, or renewal assistant) adds the highest value for Sozialplattform and/or City of Munich.
-- [ ] **Optional visual check (Lübeck mobile):** Inspect `luebeck.de` (`lid=8938711`) and `serviceportal.gemeinsamonline.de` at a 375px mobile viewport via `/browser`.
-- [ ] **Presentation visuals:** Capture clean screenshots of `stadt.muenchen.de`, `service.muenchen.de`, and `sozialplattform.de/wohngeld` for the final TUM hackathon slides.
+- [ ] **Product bet & AI-first scope:** Decide where an AI-first layer (conversational/voice pre-check, multilingual/Easy Language document-prep assistant, counseling co-pilot, or renewal assistant) adds the highest value for Sozialplattform and/or City of Munich.

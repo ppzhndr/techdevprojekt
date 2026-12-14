@@ -1,8 +1,8 @@
 # In-Depth Report: Schleswig-Holstein's EfA Wohngeld Service, Tech Stack & Bavaria's Delineation
 
 > **Primary Data Sources:**  
-> - Live REST API v2 of **Dashboard Digitale Verwaltung** (`OZG-ID 10092`, `https://api.dashboard-digitale-verwaltung.gov.de/v2/...`, data snapshot Nov–Dec 2026).  
-> - Official OZG / FITKO / IT-Planungsrat / Dataport / ITV.SH / AKDB / StMB Bavaria / BayKommun / `serviceportal.gemeinsamonline.de` / `service.muenchen.de` documentation (accessed 2026-12-14).  
+> - Live REST API v2 of **Dashboard Digitale Verwaltung** (`OZG-ID 10092`, `https://api.dashboard-digitale-verwaltung.gov.de/v2/...`, data snapshot Nov–Dec 2026) — raw JSON archived in [evidence/README.md](file:///Users/ppzahnder/Git/techdevprojekt/evidence/README.md) (`EV-10`–`EV-14`).  
+> - Official OZG / FITKO / IT-Planungsrat / Dataport / ITV.SH / AKDB / StMB Bavaria / BayKommun / `serviceportal.gemeinsamonline.de` ([EV-09](file:///Users/ppzahnder/Git/techdevprojekt/evidence/screenshots/09-luebeck-efa-mv-leak-and-postal-notice.png), [EV-17](file:///Users/ppzahnder/Git/techdevprojekt/evidence/snapshots/2026-12-14-luebeck-sh-efa-entry.txt)) / `service.muenchen.de` ([EV-05](file:///Users/ppzahnder/Git/techdevprojekt/evidence/screenshots/05-munich-intelliform-desktop-legal-wall.png), [EV-07](file:///Users/ppzahnder/Git/techdevprojekt/evidence/screenshots/07-munich-sso-bundid-bayernid.png)) documentation (accessed 2026-12-14).  
 > **Full References & Verified URLs:** See [docs/10-references-and-sources.md](file:///Users/ppzahnder/Git/techdevprojekt/docs/10-references-and-sources.md).
 
 ---

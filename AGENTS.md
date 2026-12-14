@@ -73,6 +73,7 @@ Before deciding what to build, we need to synthesize our findings into a concret
 - [docs/07-process-log.md](file:///Users/ppzahnder/Git/techdevprojekt/docs/07-process-log.md) — Chronological research process log, inspected URLs/APIs, cited search sources, and tool limitations.
 - [docs/09-wohngeld-guide-en.md](file:///Users/ppzahnder/Git/techdevprojekt/docs/09-wohngeld-guide-en.md) — Complete *Wohngeld* explainer, legal framework (`WoGG`/`SGB`/`VwGO`), and visual overview of all administrative processes.
 - [docs/10-references-and-sources.md](file:///Users/ppzahnder/Git/techdevprojekt/docs/10-references-and-sources.md) — **Central bibliography & source registry** (full APA citations with DOIs/URNs, legal statutes, and all official *Wohngeld* portals/APIs). *Always add new citations and reference URLs here.*
+- [evidence/README.md](file:///Users/ppzahnder/Git/techdevprojekt/evidence/README.md) — **Reproducible evidence archive** (`EV-01`–`EV-17`: 9 timestamped PNG screenshots, 5 Dashboard API v2 JSON snapshots, and 3 plain-text DOM snapshots with SHA-256 checksums).
 
 ### Original Source Files
 - [Hackathon - Technology and development.pdf](file:///Users/ppzahnder/Git/techdevprojekt/Hackathon%20-%20Technology%20and%20development.pdf)

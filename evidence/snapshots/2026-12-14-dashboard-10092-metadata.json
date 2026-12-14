@@ -1,0 +1,22 @@
+[
+  {
+    "ozgId": "10092",
+    "title": "Wohngeld",
+    "dropdownTitle": null,
+    "description": "Mit dem von Schleswig-Holstein bereitgestellten Onlinedienst können Bürgerinnen und Bürger mit geringem Einkommen einen Miet- oder Lastenzuschuss digital beantragen. Der Antrag berücksichtigt unter anderem Einkommen, Miete beziehungsweise Belastung und Haushaltsgröße.",
+    "isBund": false,
+    "isEfa": true,
+    "verfuegbarkeit": {
+      "verfuegbarRegion": "verfuegbarkeitRegion/10092",
+      "verfuegbarEinwohner": "verfuegbarkeitEinwohner/10092"
+    },
+    "nutzung": {
+      "antraegeEingereicht": "nutzungAntraegeZsk/10092"
+    },
+    "qualitaet": {
+      "reifegrad": "qualitaetReifegradFoederal/10092",
+      "nachnutzung": "qualitaetNachnutzung/10092",
+      "nfk": null
+    }
+  }
+]

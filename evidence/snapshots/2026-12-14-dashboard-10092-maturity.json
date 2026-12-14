@@ -1,0 +1,14 @@
+{
+  "dataReferringToDate": "2026-11-10T00:00:00",
+  "dataUpdatedAt": "2026-11-17T12:05:35.712479Z",
+  "source": "OZG-Informationsplattform",
+  "data": {
+    "total": 3,
+    "grade": [
+      {
+        "grad": "3",
+        "count": 3
+      }
+    ]
+  }
+}

@@ -1,0 +1,227 @@
+# Archived Plain-Text Snapshot
+# Source URL: https://sozialplattform.de/informationsseite-fuer-behoerden
+# Captured: 2026-12-14 (CET)
+
+Informationsseite für Behörden und Beratungsstellen - Sozialplattform
+Zum Inhalt wechseln
+Zur Servicenavigation wechseln
+Zur Suche wechseln
+Zur Hauptnavigation wechseln
+Leistungsbereiche
+Antrag stellen
+Beratungsangebote
+Hilfe & Support
+Leichte Sprache
+Gebärdensprache
+Informationsseite für Behörden
+Behörden finden hier Informationen zur Zielsetzung der Sozialplattform, Möglichkeiten der Anbindung und Nachnutzung im Sinne der EfA-Regelung sowie zugehörige Ansprechpersonen.
+Sie haben Interesse an der Nachnutzung der Sozialplattform? Melden Sie sich bei Ihrer
+Kontaktperson
+!
+Inhalte dieser Seite
+Die Informationsseiten für Behörden bieten alle übergreifenden Informationen zur Sozialplattform sowie zur Anbindung Ihrer zuständigen Stelle an die Online Dienste.Auf dieser Einstiegseite finden Sie folgende Inhalte:
+Die Sozialplattform
+–
+kurz & knapp
+Leistungen und Funktionalitäten
+Beteiligte und Ablauf des Projekts
+Ansprechpersonen zu den Themen Anbindung & Nachnutzung
+Kontaktmöglichkeiten bei bundeslandspezifischen Anliegen
+Weitere Informationen zur Anbindung
+1. Die Sozialplattform – kurz & knapp
+Um zu vermeiden, dass sich Bürgerinnen und Bürger in unterschiedlichen Lebenssituationen mit verschiedenen Portalen auseinandersetzen müssen, bietet die Sozialplattform einen unmittelbaren und zentralen Onlinezugang zu Sozialleistungen des Themenfeldes Arbeit und Ruhestand aus einer Hand.
+Die Bereitstellung von Beratungsleistungen sowie die Antragstellung für Sozialleistungen werden digital und einfach ermöglicht – intuitiv nutzbar und barrierearm. Darüber hinaus sind die Informationsseiten mehrsprachig vorhanden.
+2. Leistungen und Funktionalitäten
+Welche Leistungen deckt die Sozialplattform ab?
+Die Sozialplattform deckt die folgenden OZG-Leistungen ab:
+Aktivierung und berufliche Eingliederung
+Grundsicherungsgeld*
+Bedarf für Bildung und Teilhabe (BuT)
+Bescheinigung für Geringverdiener
+Förderung der Aufnahme einer Erwerbstätigkeit
+Grundsicherung im Alter und bei Erwerbsminderung
+Hilfe zum Lebensunterhalt (HzL)
+Hilfe zur Überwindung besonderer sozialer Schwierigkeiten
+Leistungen nach Asylbewerberleistungsgesetz
+Soziale Entschädigung (SGB XIV)
+Schuldnerberatung
+Suchtberatung
+Übernahme von Mietrückständen
+*in Hessen betriebene EfA („Einer für alle“)-Leistung
+Die hier aufgeführten OZG-Leistungen werden teilweise in mehreren Antragstrecken umgesetzt.
+Welche Funktionalitäten bietet die Sozialplattform?
+Die Sozialplattform bietet den Bürgerinnen und Bürgern, Beratungsstellen und Kommunen eine Vielzahl an Funktionen:
+Sozialleistungsfinder
+Ratsuchende finden durch die Beantwortung von wenigen Fragen zu ihrer Lebenssituation heraus, auf welche Leistung sie potenziell Anspruch haben.
+Antragsstrecken
+Über die Sozialplattform können verschiedene Anträge für Sozialleistungen des Themenfeldes Arbeit und Ruhestand gestellt werden. Beispiele finden Sie im Bereich
+Prototypen von Antragsstecken zum Durchklicken
+.
+Beratungsstellenfinder
+Ratsuchende können mit dieser Funktion Beratungsangebote zu den Themen Sucht, Schulden und Wohnungsnotfallhilfe in ihrer Umgebung suchen.
+Self-Service Funktion für Beratungsstellen
+Beratungsstellen können mit dieser Funktion ihre Daten (z. B. Kontaktdaten, Öffnungszeiten, etc.) eigenständig pflegen und auf eigene Angebote verlinken.
+Wie funktioniert der Informations- und Antragsprozess für die Bürgerin/ den Bürger?
+Bürgerinnen und Bürger, die Sozialleistungen beantragen oder sich darüber informieren möchten, können mithilfe des
+Sozialleistungsfinders
+auf der Sozialplattform nach potenziellen Leistungen suchen.
+Nach Beantwortung weniger einfacher Fragen werden potenziell einschlägige Sozialleistungen inklusive Kurzinformationen angezeigt.
+Bürgerinnen und Bürger können sich weitergehend über die Leistung informieren oder direkt den Antrag stellen.
+Dafür authentisiert sich die Bürgerin oder der Bürger z. B. über die BundID und füllt den Antrag online aus.
+Anschließend kann der Antrag über das Portal direkt an die zuständige Stelle versendet werden.
+Es ist auch möglich, dass Betreuende oder Bevollmächtigte die Anträge in Vertretung stellen.
+3. Beteiligte und Ablauf des Projekts
+Über den Projektverlauf wurden eine Vielzahl von Nutzenden und Trägern aller föderalen Ebenen einbezogen. Den Kern der Beteiligung bildet der Steuerungskreis des Projekts, bestehend aus den Mitgliedern (je ein/e Vertreter/in der mitnutzenden Länder), dem Vorsitz (NRW in seiner Rolle als betreibendes Land), weiteren Gästen (Bundesministerium für Arbeit und Soziales, kommunale Spitzenverbände sowie die Bundesarbeitsgemeinschaft der freien Wohlfahrtspflege) und beratenden Mitgliedern (Vertreter/innen des betreibenden Landes, der GKSt und des Herausgebers von XSozial). Der Steuerungskreis tagt mindestens zwei Mal pro Jahr.
+In der Projektphase bis Ende 2023 haben die ständigen Mitglieder des Steuerungskreises Fachexpertinnen und Fachexperten der OZG-Umsetzung aus ihren Bundesländern nominiert, um an der fachlichen Erarbeitung der digitalen Anträge mitzuarbeiten. Durch einen regelmäßigen Austausch mit Vertreterinnen und Vertretern von Kommunen und Beratungsstellen, Arbeitsgruppen mit Dachverbänden und Trägern der Beratungsstellen werden die Anforderungen und Vorschläge zum Auf- und Ausbau der Sozialplattform diskutiert und aufgenommen.
+Seit 2024 ist die Sozialplattform in den Regelbetrieb übergegangen. Die fachliche Expertise wird durch das Redaktionsnetzwerk gestellt. Fachexpertinnen und Fachexperten aus den nachnutzenden Bundesländern sind mitverantwortlich für das Melden von notwendigen Änderungen am Gesetz und Mitwirken am Ausarbeiten der Änderungen an der Antragsstrecke.
+Über Nutzertests und iterative Feedbackschleifen während des gesamten Projekts wurde die kontinuierliche Einbindung der Nutzerinnen und Nutzer gewährleistet. Hierdurch wurden Anhaltspunkte für die stetige Verbesserung der Nutzerzentrierung geliefert.
+4. Ansprechpersonen zu den Themen Anbindung & Nachnutzung
+Die folgenden Bundesländer nehmen den Anbindungs- und Kommunensupport der Sozialplattform in Anspruch:
+Brandenburg
+Bremen
+Hamburg
+Hessen
+Nordrhein-Westfalen
+Sachsen
+Sachsen-Anhalt
+Schleswig-Holstein
+Zuständige Stellen aus diesen Bundesländern können sich gerne direkt an die Sozialplattform wenden
+(anbindung@sozialplattform.info
+).
+Zuständige Stellen der hier nicht aufgelisteten Bundesländer wenden sich bitte direkt an die
+Ansprechperson des Landes
+.
+Bei bundeslandspezifischen Fragen, beispielsweise zur Finanzierungsregelung, können Sie die koordinierende Stelle Ihres Landes ansprechen.
+5. Kontaktmöglichkeiten der koordinierenden Stellen der Länder
+Baden-Württemberg
+Für technische Fragen zur Anbindung an die Sozialplattform wenden Sie sich an:
+anbindung@sozialplattform.info
+Für landesspezifische Fragen wenden Sie sich bitte an:
+sp@ozg.land
+Bayern
+Für landesspezifische Fragen wenden Sie sich bitte an:
+ozg-sozialplattform@baykommun.bayern
+Berlin
+Ihr Bundesland nutzt bislang die Sozialplattform
+nicht
+. Dahingehend sind der Sozialplattform keine Ansprechpersonen bei einem Nachnutzungsinteresse bekannt.
+Brandenburg
+Für technische Fragen zur Anbindung an die Sozialplattform wenden Sie sich an:
+anbindung@sozialplattform.info
+Für landesspezifische Fragen wenden Sie sich bitte an:
+Frau Neumann
+edda.neumann@mgs.brandenburg.de
+Bremen
+Für technische Fragen zur Anbindung an die Sozialplattform wenden Sie sich an: :
+anbindung@sozialplattform.info
+Für landesspezifische Fragen wenden Sie sich bitte an:
+ozg@soziales.bremen.de
+Hamburg
+Für technische Fragen zur Anbindung an die Sozialplattform wenden Sie sich an:
+anbindung@sozialplattform.info
+Für landesspezifische Fragen wenden Sie sich bitte an:
+Frau Cordes-Brockmann
+annika.cordes-brockmann@soziales.hamburg.de
+Hessen
+Für technische Fragen zur Anbindung an die Sozialplattform wenden Sie sich an:
+anbindung@sozialplattform.info
+Für landesspezifische Fragen wenden Sie sich bitte an:
+Kompetenzstelle kommunale Verwaltungsdigitalisierung
+kkv@digitales.hessen.de
+Mecklenburg-Vorpommern
+Für landesspezifische Fragen wenden Sie sich bitte an:
+Z
+entrum für Digitalisierung Mecklenburg-Vorpommern (ZDMV)
+ozg-service@zd.mv-regierung.de
+Ministerium für Inneres, Bau und Digitalisierung des Landes Mecklenburg-Vorpommern
+ozg@im.mv-regierung.de
+Niedersachsen
+Für landesspezifische Fragen wenden Sie sich bitte an:
+digitalhub@govconnect.de
+Nordrhein-Westfalen
+Für technische Fragen zur Anbindung an die Sozialplattform wenden Sie sich an:
+anbindung@sozialplattform.info
+Für landesspezifische Fragen wenden Sie sich bitte an:
+kommunalvertreter@digitales.nrw.de
+Rheinland-Pfalz
+Für landesspezifische Fragen wenden Sie sich bitte an:
+OZG-Prozessbegleitung@masffj.rlp.de
+Saarland
+Für landesspezifische Fragen wenden Sie sich bitte an:
+ozg@wirtschaft.saarland.de
+Sachsen
+Für technische Fragen zur Anbindung an die Sozialplattform wenden Sie sich an:
+anbindung@sozialplattform.info
+Für landesspezifische Fragen wenden Sie sich bitte an:
+support.ozg@sms.sachsen.de
+Sachsen-Anhalt
+Für technische Fragen zur Anbindung an die Sozialplattform wenden Sie sich an:
+anbindung@sozialplattform.info
+Für landesspezifische Fragen wenden Sie sich bitte an:
+ozg@sachsen-anhalt.de
+Schleswig-Holstein
+Für technische Fragen zur Anbindung an die Sozialplattform wenden Sie sich an:
+anbindung@sozialplattform.info
+Für landesspezifische Fragen wenden Sie sich bitte an:
+onlinedienste@lr.landsh.de
+Thüringen
+Für landesspezifische Fragen wenden Sie sich bitte an:
+tf-ar@ozg.thueringen.de
+6. Weitere Informationen zur Anbindung
+Nachnutzung & Kosten
+Auf dieser Seite werden rechtliche und technische Hintergründe sowie Kosten der Anbindung an die Sozialplattform erläutert.
+Schnittstellen & Anbindung
+Grundsätzliche Informationen zur Anbindung, den möglichen Anbindungsvarianten und dem Ablauf vom geäußerten Nachnutzungsinteresse bis zur tatsächlichen Anbindung.
+Prototypen von Antragsstrecken zum Durchklicken
+Click-Dummies als einfache Möglichkeit, einen Eindruck der Antragsstrecken auf der Sozialplattform zu erhalten.
+Referenzen
+Erfahrungsberichte von Verantwortlichen anderer Behörden, die sich zu einer Anbindung an die Sozialplattform entschieden haben.
+Downloadbereich
+In diesem Bereich sind weitere Informationen zur Sozialplattform und Anbindung als downloadbare Dokumente hinterlegt.
+Datenschutz
+Informationen zum Datenschutz auf der Sozialplattform.
+Fragen & Feedback
+Fragen zu Leistungen
+Ihre zuständige Stelle finden Sie auf den Antragsseiten, wenn Sie Ihren Ort oder Ihre Postleitzahl angeben.
+Häufig gestellte Fragen
+Kontakt
+Technische Fragen
+0211 837-1955
+Montag bis Freitag 8 - 18 Uhr
+Kontakt bei Fragen zur Leistung: Ihre zuständige Stelle. Diese finden Sie auf den Antragsseiten, wenn Sie Ihre Postleitzahl angeben.
+Feedback. War dieser Inhalt für Sie hilfreich?
+Bitte geben Sie uns Feedback, damit wir die Sozialplattform für Sie besser machen können.
+Feedback angeben
+Leistungsbereiche
+Arbeitslosigkeit & Arbeitsuche
+Sozialhilfe & Grundsicherung
+Wohnen
+Schule, Studium, Ausbildung
+Leistungen für Familien
+Migration & Asyl
+Alter & Ruhestand
+Gesundheit & Pflege
+Sozialleistungen finden
+Häufig genutzte Anträge
+Grundsicherungsgeld
+Hilfe zum Lebensunterhalt
+Grundsicherung im Alter und bei Erwerbsminderung
+Wohngeld
+Wohnberechtigungsschein
+Beratungsangebote
+Schuldnerberatung
+Suchtberatung
+Wohnungsnotfallhilfe
+Beratung für Angehörige
+Beratungsstellenfinder
+Weitere Themen
+Häufig gestellte Fragen
+Informationen zum Single Digital Gateway
+Für Kommunen, Behörden und Ämter
+Informationsseite für Beratungsstellen
+Die Sozialplattform ist ein ländergemeinsamer Online-Dienst. Dieser wurde federführend durch das Ministerium für Arbeit, Gesundheit und Soziales des Landes Nordrhein-Westfalen in Zusammenarbeit mit dem Bundesministerium für Arbeit und Soziales umgesetzt.
+© 2021 - 2026 sozialplattform.de
+Datenschutz
+Impressum
+Nutzungsbedingungen
+Erklärung zur Barrierefreiheit

@@ -1,0 +1,211 @@
+{
+  "dataReferringToDate": "2026-11-10T00:00:00",
+  "dataUpdatedAt": "2026-11-17T12:05:35.712479Z",
+  "source": "Portalverbund Online-Gateway (PVOG), Statistisches Bundesamt (Destatis)",
+  "data": [
+    {
+      "bundesland": "-1",
+      "bundeslandName": "Alle",
+      "verfuegbarkeiten": [
+        {
+          "totalCitizens": 83577140,
+          "available": 69405597,
+          "availableFuerAlle": false,
+          "fullyAvailable": "teilweise"
+        }
+      ]
+    },
+    {
+      "bundesland": "01",
+      "bundeslandName": "Schleswig-Holstein",
+      "verfuegbarkeiten": [
+        {
+          "totalCitizens": 2959517,
+          "available": 2489360,
+          "availableFuerAlle": false,
+          "fullyAvailable": "teilweise"
+        }
+      ]
+    },
+    {
+      "bundesland": "02",
+      "bundeslandName": "Hamburg",
+      "verfuegbarkeiten": [
+        {
+          "totalCitizens": 1862565,
+          "available": 1862565,
+          "availableFuerAlle": true,
+          "fullyAvailable": "voll"
+        }
+      ]
+    },
+    {
+      "bundesland": "03",
+      "bundeslandName": "Niedersachsen",
+      "verfuegbarkeiten": [
+        {
+          "totalCitizens": 8004489,
+          "available": 5519360,
+          "availableFuerAlle": false,
+          "fullyAvailable": "teilweise"
+        }
+      ]
+    },
+    {
+      "bundesland": "04",
+      "bundeslandName": "Bremen",
+      "verfuegbarkeiten": [
+        {
+          "totalCitizens": 704881,
+          "available": 704881,
+          "availableFuerAlle": true,
+          "fullyAvailable": "voll"
+        }
+      ]
+    },
+    {
+      "bundesland": "05",
+      "bundeslandName": "Nordrhein-Westfalen",
+      "verfuegbarkeiten": [
+        {
+          "totalCitizens": 18034454,
+          "available": 9632494,
+          "availableFuerAlle": false,
+          "fullyAvailable": "teilweise"
+        }
+      ]
+    },
+    {
+      "bundesland": "06",
+      "bundeslandName": "Hessen",
+      "verfuegbarkeiten": [
+        {
+          "totalCitizens": 6280793,
+          "available": 6280793,
+          "availableFuerAlle": true,
+          "fullyAvailable": "teilweise"
+        }
+      ]
+    },
+    {
+      "bundesland": "07",
+      "bundeslandName": "Rheinland-Pfalz",
+      "verfuegbarkeiten": [
+        {
+          "totalCitizens": 4129569,
+          "available": 4023226,
+          "availableFuerAlle": false,
+          "fullyAvailable": "teilweise"
+        }
+      ]
+    },
+    {
+      "bundesland": "08",
+      "bundeslandName": "Baden-Württemberg",
+      "verfuegbarkeiten": [
+        {
+          "totalCitizens": 11245898,
+          "available": 10131305,
+          "availableFuerAlle": false,
+          "fullyAvailable": "teilweise"
+        }
+      ]
+    },
+    {
+      "bundesland": "09",
+      "bundeslandName": "Bayern",
+      "verfuegbarkeiten": [
+        {
+          "totalCitizens": 13248928,
+          "available": 13248928,
+          "availableFuerAlle": true,
+          "fullyAvailable": "voll"
+        }
+      ]
+    },
+    {
+      "bundesland": "10",
+      "bundeslandName": "Saarland",
+      "verfuegbarkeiten": [
+        {
+          "totalCitizens": 1012141,
+          "available": 1012141,
+          "availableFuerAlle": true,
+          "fullyAvailable": "voll"
+        }
+      ]
+    },
+    {
+      "bundesland": "11",
+      "bundeslandName": "Berlin",
+      "verfuegbarkeiten": [
+        {
+          "totalCitizens": 3685265,
+          "available": 3685265,
+          "availableFuerAlle": true,
+          "fullyAvailable": "teilweise"
+        }
+      ]
+    },
+    {
+      "bundesland": "12",
+      "bundeslandName": "Brandenburg",
+      "verfuegbarkeiten": [
+        {
+          "totalCitizens": 2556747,
+          "available": 1728608,
+          "availableFuerAlle": false,
+          "fullyAvailable": "teilweise"
+        }
+      ]
+    },
+    {
+      "bundesland": "13",
+      "bundeslandName": "Mecklenburg-Vorpommern",
+      "verfuegbarkeiten": [
+        {
+          "totalCitizens": 1573597,
+          "available": 1423466,
+          "availableFuerAlle": false,
+          "fullyAvailable": "teilweise"
+        }
+      ]
+    },
+    {
+      "bundesland": "14",
+      "bundeslandName": "Sachsen",
+      "verfuegbarkeiten": [
+        {
+          "totalCitizens": 4042422,
+          "available": 4042422,
+          "availableFuerAlle": true,
+          "fullyAvailable": "voll"
+        }
+      ]
+    },
+    {
+      "bundesland": "15",
+      "bundeslandName": "Sachsen-Anhalt",
+      "verfuegbarkeiten": [
+        {
+          "totalCitizens": 2135597,
+          "available": 2135597,
+          "availableFuerAlle": true,
+          "fullyAvailable": "teilweise"
+        }
+      ]
+    },
+    {
+      "bundesland": "16",
+      "bundeslandName": "Thüringen",
+      "verfuegbarkeiten": [
+        {
+          "totalCitizens": 2100277,
+          "available": 1485186,
+          "availableFuerAlle": false,
+          "fullyAvailable": "teilweise"
+        }
+      ]
+    }
+  ]
+}

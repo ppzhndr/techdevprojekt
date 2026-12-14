@@ -1,0 +1,1105 @@
+{
+  "dataReferringToDate": "2026-09-01T00:00:00",
+  "dataUpdatedAt": "2026-12-08T09:04:49.989077Z",
+  "source": "Zentrale Statistik-Komponente (ZSK)",
+  "data": [
+    {
+      "bundesland": "-1",
+      "bundeslandName": "Alle",
+      "antraege": [
+        {
+          "dataReferringToDate": "2024-07-01T00:00:00",
+          "antraege": 2031
+        },
+        {
+          "dataReferringToDate": "2025-02-01T00:00:00",
+          "antraege": 3243
+        },
+        {
+          "dataReferringToDate": "2024-08-01T00:00:00",
+          "antraege": 2269
+        },
+        {
+          "dataReferringToDate": "2026-02-01T00:00:00",
+          "antraege": 6869
+        },
+        {
+          "dataReferringToDate": "2025-03-01T00:00:00",
+          "antraege": 3603
+        },
+        {
+          "dataReferringToDate": "2026-06-01T00:00:00",
+          "antraege": 8609
+        },
+        {
+          "dataReferringToDate": "2024-10-01T00:00:00",
+          "antraege": 2768
+        },
+        {
+          "dataReferringToDate": "2024-09-01T00:00:00",
+          "antraege": 2530
+        },
+        {
+          "dataReferringToDate": "2024-12-01T00:00:00",
+          "antraege": 2342
+        },
+        {
+          "dataReferringToDate": "2024-11-01T00:00:00",
+          "antraege": 2746
+        },
+        {
+          "dataReferringToDate": "2025-09-01T00:00:00",
+          "antraege": 3547
+        },
+        {
+          "dataReferringToDate": "2024-05-01T00:00:00",
+          "antraege": 1561
+        },
+        {
+          "dataReferringToDate": "2025-10-01T00:00:00",
+          "antraege": 4071
+        },
+        {
+          "dataReferringToDate": "2026-03-01T00:00:00",
+          "antraege": 8464
+        },
+        {
+          "dataReferringToDate": "2025-12-01T00:00:00",
+          "antraege": 3822
+        },
+        {
+          "dataReferringToDate": "2025-07-01T00:00:00",
+          "antraege": 3979
+        },
+        {
+          "dataReferringToDate": "2026-04-01T00:00:00",
+          "antraege": 7764
+        },
+        {
+          "dataReferringToDate": "2026-07-01T00:00:00",
+          "antraege": 9587
+        },
+        {
+          "dataReferringToDate": "2025-05-01T00:00:00",
+          "antraege": 3309
+        },
+        {
+          "dataReferringToDate": "2025-11-01T00:00:00",
+          "antraege": 4325
+        },
+        {
+          "dataReferringToDate": "2026-08-01T00:00:00",
+          "antraege": 10308
+        },
+        {
+          "dataReferringToDate": "2024-06-01T00:00:00",
+          "antraege": 1613
+        },
+        {
+          "dataReferringToDate": "2025-08-01T00:00:00",
+          "antraege": 3677
+        },
+        {
+          "dataReferringToDate": "2025-04-01T00:00:00",
+          "antraege": 3480
+        },
+        {
+          "dataReferringToDate": "2026-01-01T00:00:00",
+          "antraege": 5647
+        },
+        {
+          "dataReferringToDate": "2026-05-01T00:00:00",
+          "antraege": 8401
+        },
+        {
+          "dataReferringToDate": "2025-06-01T00:00:00",
+          "antraege": 3395
+        },
+        {
+          "dataReferringToDate": "2026-09-01T00:00:00",
+          "antraege": 10310
+        },
+        {
+          "dataReferringToDate": "2025-01-01T00:00:00",
+          "antraege": 3845
+        }
+      ]
+    },
+    {
+      "bundesland": "01",
+      "bundeslandName": "Schleswig-Holstein",
+      "antraege": [
+        {
+          "dataReferringToDate": "2024-07-01T00:00:00",
+          "antraege": 313
+        },
+        {
+          "dataReferringToDate": "2025-02-01T00:00:00",
+          "antraege": 499
+        },
+        {
+          "dataReferringToDate": "2024-08-01T00:00:00",
+          "antraege": 293
+        },
+        {
+          "dataReferringToDate": "2026-02-01T00:00:00",
+          "antraege": 606
+        },
+        {
+          "dataReferringToDate": "2025-03-01T00:00:00",
+          "antraege": 592
+        },
+        {
+          "dataReferringToDate": "2026-06-01T00:00:00",
+          "antraege": 618
+        },
+        {
+          "dataReferringToDate": "2024-10-01T00:00:00",
+          "antraege": 305
+        },
+        {
+          "dataReferringToDate": "2024-09-01T00:00:00",
+          "antraege": 328
+        },
+        {
+          "dataReferringToDate": "2024-12-01T00:00:00",
+          "antraege": 366
+        },
+        {
+          "dataReferringToDate": "2024-11-01T00:00:00",
+          "antraege": 342
+        },
+        {
+          "dataReferringToDate": "2025-09-01T00:00:00",
+          "antraege": 518
+        },
+        {
+          "dataReferringToDate": "2024-05-01T00:00:00",
+          "antraege": 268
+        },
+        {
+          "dataReferringToDate": "2025-10-01T00:00:00",
+          "antraege": 594
+        },
+        {
+          "dataReferringToDate": "2026-03-01T00:00:00",
+          "antraege": 692
+        },
+        {
+          "dataReferringToDate": "2025-12-01T00:00:00",
+          "antraege": 561
+        },
+        {
+          "dataReferringToDate": "2025-07-01T00:00:00",
+          "antraege": 611
+        },
+        {
+          "dataReferringToDate": "2026-04-01T00:00:00",
+          "antraege": 561
+        },
+        {
+          "dataReferringToDate": "2026-07-01T00:00:00",
+          "antraege": 666
+        },
+        {
+          "dataReferringToDate": "2025-05-01T00:00:00",
+          "antraege": 524
+        },
+        {
+          "dataReferringToDate": "2025-11-01T00:00:00",
+          "antraege": 623
+        },
+        {
+          "dataReferringToDate": "2026-08-01T00:00:00",
+          "antraege": 706
+        },
+        {
+          "dataReferringToDate": "2024-06-01T00:00:00",
+          "antraege": 276
+        },
+        {
+          "dataReferringToDate": "2025-08-01T00:00:00",
+          "antraege": 593
+        },
+        {
+          "dataReferringToDate": "2025-04-01T00:00:00",
+          "antraege": 482
+        },
+        {
+          "dataReferringToDate": "2026-01-01T00:00:00",
+          "antraege": 772
+        },
+        {
+          "dataReferringToDate": "2026-05-01T00:00:00",
+          "antraege": 519
+        },
+        {
+          "dataReferringToDate": "2025-06-01T00:00:00",
+          "antraege": 488
+        },
+        {
+          "dataReferringToDate": "2026-09-01T00:00:00",
+          "antraege": 687
+        },
+        {
+          "dataReferringToDate": "2025-01-01T00:00:00",
+          "antraege": 571
+        }
+      ]
+    },
+    {
+      "bundesland": "02",
+      "bundeslandName": "Hamburg",
+      "antraege": [
+        {
+          "dataReferringToDate": "2024-07-01T00:00:00",
+          "antraege": 824
+        },
+        {
+          "dataReferringToDate": "2025-02-01T00:00:00",
+          "antraege": 1344
+        },
+        {
+          "dataReferringToDate": "2024-08-01T00:00:00",
+          "antraege": 1045
+        },
+        {
+          "dataReferringToDate": "2026-02-01T00:00:00",
+          "antraege": 1388
+        },
+        {
+          "dataReferringToDate": "2025-03-01T00:00:00",
+          "antraege": 1382
+        },
+        {
+          "dataReferringToDate": "2026-06-01T00:00:00",
+          "antraege": 1491
+        },
+        {
+          "dataReferringToDate": "2024-10-01T00:00:00",
+          "antraege": 1308
+        },
+        {
+          "dataReferringToDate": "2024-09-01T00:00:00",
+          "antraege": 1183
+        },
+        {
+          "dataReferringToDate": "2024-12-01T00:00:00",
+          "antraege": 1034
+        },
+        {
+          "dataReferringToDate": "2024-11-01T00:00:00",
+          "antraege": 1242
+        },
+        {
+          "dataReferringToDate": "2025-09-01T00:00:00",
+          "antraege": 1312
+        },
+        {
+          "dataReferringToDate": "2024-05-01T00:00:00",
+          "antraege": 638
+        },
+        {
+          "dataReferringToDate": "2025-10-01T00:00:00",
+          "antraege": 1504
+        },
+        {
+          "dataReferringToDate": "2026-03-01T00:00:00",
+          "antraege": 1449
+        },
+        {
+          "dataReferringToDate": "2025-12-01T00:00:00",
+          "antraege": 1308
+        },
+        {
+          "dataReferringToDate": "2025-07-01T00:00:00",
+          "antraege": 1563
+        },
+        {
+          "dataReferringToDate": "2026-04-01T00:00:00",
+          "antraege": 1365
+        },
+        {
+          "dataReferringToDate": "2026-07-01T00:00:00",
+          "antraege": 1454
+        },
+        {
+          "dataReferringToDate": "2025-05-01T00:00:00",
+          "antraege": 1153
+        },
+        {
+          "dataReferringToDate": "2025-11-01T00:00:00",
+          "antraege": 1587
+        },
+        {
+          "dataReferringToDate": "2026-08-01T00:00:00",
+          "antraege": 1640
+        },
+        {
+          "dataReferringToDate": "2024-06-01T00:00:00",
+          "antraege": 630
+        },
+        {
+          "dataReferringToDate": "2025-08-01T00:00:00",
+          "antraege": 1353
+        },
+        {
+          "dataReferringToDate": "2025-04-01T00:00:00",
+          "antraege": 1492
+        },
+        {
+          "dataReferringToDate": "2026-01-01T00:00:00",
+          "antraege": 1649
+        },
+        {
+          "dataReferringToDate": "2026-05-01T00:00:00",
+          "antraege": 1384
+        },
+        {
+          "dataReferringToDate": "2025-06-01T00:00:00",
+          "antraege": 1406
+        },
+        {
+          "dataReferringToDate": "2026-09-01T00:00:00",
+          "antraege": 1543
+        },
+        {
+          "dataReferringToDate": "2025-01-01T00:00:00",
+          "antraege": 1704
+        }
+      ]
+    },
+    {
+      "bundesland": "03",
+      "bundeslandName": "Niedersachsen",
+      "antraege": [
+        {
+          "dataReferringToDate": "2024-07-01T00:00:00",
+          "antraege": 361
+        },
+        {
+          "dataReferringToDate": "2025-02-01T00:00:00",
+          "antraege": 488
+        },
+        {
+          "dataReferringToDate": "2024-08-01T00:00:00",
+          "antraege": 373
+        },
+        {
+          "dataReferringToDate": "2026-02-01T00:00:00",
+          "antraege": 696
+        },
+        {
+          "dataReferringToDate": "2025-03-01T00:00:00",
+          "antraege": 557
+        },
+        {
+          "dataReferringToDate": "2026-06-01T00:00:00",
+          "antraege": 715
+        },
+        {
+          "dataReferringToDate": "2024-10-01T00:00:00",
+          "antraege": 439
+        },
+        {
+          "dataReferringToDate": "2024-09-01T00:00:00",
+          "antraege": 439
+        },
+        {
+          "dataReferringToDate": "2024-12-01T00:00:00",
+          "antraege": 436
+        },
+        {
+          "dataReferringToDate": "2024-11-01T00:00:00",
+          "antraege": 504
+        },
+        {
+          "dataReferringToDate": "2025-09-01T00:00:00",
+          "antraege": 551
+        },
+        {
+          "dataReferringToDate": "2024-05-01T00:00:00",
+          "antraege": 290
+        },
+        {
+          "dataReferringToDate": "2025-10-01T00:00:00",
+          "antraege": 568
+        },
+        {
+          "dataReferringToDate": "2026-03-01T00:00:00",
+          "antraege": 676
+        },
+        {
+          "dataReferringToDate": "2025-12-01T00:00:00",
+          "antraege": 505
+        },
+        {
+          "dataReferringToDate": "2025-07-01T00:00:00",
+          "antraege": 578
+        },
+        {
+          "dataReferringToDate": "2026-04-01T00:00:00",
+          "antraege": 655
+        },
+        {
+          "dataReferringToDate": "2026-07-01T00:00:00",
+          "antraege": 708
+        },
+        {
+          "dataReferringToDate": "2025-05-01T00:00:00",
+          "antraege": 533
+        },
+        {
+          "dataReferringToDate": "2025-11-01T00:00:00",
+          "antraege": 553
+        },
+        {
+          "dataReferringToDate": "2026-08-01T00:00:00",
+          "antraege": 1090
+        },
+        {
+          "dataReferringToDate": "2024-06-01T00:00:00",
+          "antraege": 299
+        },
+        {
+          "dataReferringToDate": "2025-08-01T00:00:00",
+          "antraege": 600
+        },
+        {
+          "dataReferringToDate": "2025-04-01T00:00:00",
+          "antraege": 453
+        },
+        {
+          "dataReferringToDate": "2026-01-01T00:00:00",
+          "antraege": 678
+        },
+        {
+          "dataReferringToDate": "2026-05-01T00:00:00",
+          "antraege": 675
+        },
+        {
+          "dataReferringToDate": "2025-06-01T00:00:00",
+          "antraege": 497
+        },
+        {
+          "dataReferringToDate": "2026-09-01T00:00:00",
+          "antraege": 992
+        },
+        {
+          "dataReferringToDate": "2025-01-01T00:00:00",
+          "antraege": 626
+        }
+      ]
+    },
+    {
+      "bundesland": "04",
+      "bundeslandName": "Bremen",
+      "antraege": [
+        {
+          "dataReferringToDate": "2024-07-01T00:00:00",
+          "antraege": 152
+        },
+        {
+          "dataReferringToDate": "2025-02-01T00:00:00",
+          "antraege": 222
+        },
+        {
+          "dataReferringToDate": "2024-08-01T00:00:00",
+          "antraege": 146
+        },
+        {
+          "dataReferringToDate": "2026-02-01T00:00:00",
+          "antraege": 270
+        },
+        {
+          "dataReferringToDate": "2025-03-01T00:00:00",
+          "antraege": 211
+        },
+        {
+          "dataReferringToDate": "2026-06-01T00:00:00",
+          "antraege": 225
+        },
+        {
+          "dataReferringToDate": "2024-10-01T00:00:00",
+          "antraege": 216
+        },
+        {
+          "dataReferringToDate": "2024-09-01T00:00:00",
+          "antraege": 177
+        },
+        {
+          "dataReferringToDate": "2024-12-01T00:00:00",
+          "antraege": 168
+        },
+        {
+          "dataReferringToDate": "2024-11-01T00:00:00",
+          "antraege": 195
+        },
+        {
+          "dataReferringToDate": "2025-09-01T00:00:00",
+          "antraege": 202
+        },
+        {
+          "dataReferringToDate": "2024-05-01T00:00:00",
+          "antraege": 136
+        },
+        {
+          "dataReferringToDate": "2025-10-01T00:00:00",
+          "antraege": 218
+        },
+        {
+          "dataReferringToDate": "2026-03-01T00:00:00",
+          "antraege": 271
+        },
+        {
+          "dataReferringToDate": "2025-12-01T00:00:00",
+          "antraege": 221
+        },
+        {
+          "dataReferringToDate": "2025-07-01T00:00:00",
+          "antraege": 233
+        },
+        {
+          "dataReferringToDate": "2026-04-01T00:00:00",
+          "antraege": 240
+        },
+        {
+          "dataReferringToDate": "2026-07-01T00:00:00",
+          "antraege": 295
+        },
+        {
+          "dataReferringToDate": "2025-05-01T00:00:00",
+          "antraege": 196
+        },
+        {
+          "dataReferringToDate": "2025-11-01T00:00:00",
+          "antraege": 246
+        },
+        {
+          "dataReferringToDate": "2026-08-01T00:00:00",
+          "antraege": 292
+        },
+        {
+          "dataReferringToDate": "2024-06-01T00:00:00",
+          "antraege": 122
+        },
+        {
+          "dataReferringToDate": "2025-08-01T00:00:00",
+          "antraege": 198
+        },
+        {
+          "dataReferringToDate": "2025-04-01T00:00:00",
+          "antraege": 207
+        },
+        {
+          "dataReferringToDate": "2026-01-01T00:00:00",
+          "antraege": 298
+        },
+        {
+          "dataReferringToDate": "2026-05-01T00:00:00",
+          "antraege": 225
+        },
+        {
+          "dataReferringToDate": "2025-06-01T00:00:00",
+          "antraege": 168
+        },
+        {
+          "dataReferringToDate": "2026-09-01T00:00:00",
+          "antraege": 260
+        },
+        {
+          "dataReferringToDate": "2025-01-01T00:00:00",
+          "antraege": 266
+        }
+      ]
+    },
+    {
+      "bundesland": "05",
+      "bundeslandName": "Nordrhein-Westfalen",
+      "antraege": [
+        {
+          "dataReferringToDate": "2024-07-01T00:00:00",
+          "antraege": 143
+        },
+        {
+          "dataReferringToDate": "2025-02-01T00:00:00",
+          "antraege": 301
+        },
+        {
+          "dataReferringToDate": "2024-08-01T00:00:00",
+          "antraege": 153
+        },
+        {
+          "dataReferringToDate": "2026-02-01T00:00:00",
+          "antraege": 3347
+        },
+        {
+          "dataReferringToDate": "2025-03-01T00:00:00",
+          "antraege": 412
+        },
+        {
+          "dataReferringToDate": "2026-06-01T00:00:00",
+          "antraege": 4957
+        },
+        {
+          "dataReferringToDate": "2024-10-01T00:00:00",
+          "antraege": 180
+        },
+        {
+          "dataReferringToDate": "2024-09-01T00:00:00",
+          "antraege": 143
+        },
+        {
+          "dataReferringToDate": "2024-12-01T00:00:00",
+          "antraege": 77
+        },
+        {
+          "dataReferringToDate": "2024-11-01T00:00:00",
+          "antraege": 163
+        },
+        {
+          "dataReferringToDate": "2025-09-01T00:00:00",
+          "antraege": 574
+        },
+        {
+          "dataReferringToDate": "2024-05-01T00:00:00",
+          "antraege": 114
+        },
+        {
+          "dataReferringToDate": "2025-10-01T00:00:00",
+          "antraege": 662
+        },
+        {
+          "dataReferringToDate": "2026-03-01T00:00:00",
+          "antraege": 4720
+        },
+        {
+          "dataReferringToDate": "2025-12-01T00:00:00",
+          "antraege": 808
+        },
+        {
+          "dataReferringToDate": "2025-07-01T00:00:00",
+          "antraege": 552
+        },
+        {
+          "dataReferringToDate": "2026-04-01T00:00:00",
+          "antraege": 4377
+        },
+        {
+          "dataReferringToDate": "2026-07-01T00:00:00",
+          "antraege": 5747
+        },
+        {
+          "dataReferringToDate": "2025-05-01T00:00:00",
+          "antraege": 487
+        },
+        {
+          "dataReferringToDate": "2025-11-01T00:00:00",
+          "antraege": 717
+        },
+        {
+          "dataReferringToDate": "2026-08-01T00:00:00",
+          "antraege": 5754
+        },
+        {
+          "dataReferringToDate": "2024-06-01T00:00:00",
+          "antraege": 122
+        },
+        {
+          "dataReferringToDate": "2025-08-01T00:00:00",
+          "antraege": 542
+        },
+        {
+          "dataReferringToDate": "2025-04-01T00:00:00",
+          "antraege": 436
+        },
+        {
+          "dataReferringToDate": "2026-01-01T00:00:00",
+          "antraege": 1611
+        },
+        {
+          "dataReferringToDate": "2026-05-01T00:00:00",
+          "antraege": 4966
+        },
+        {
+          "dataReferringToDate": "2025-06-01T00:00:00",
+          "antraege": 438
+        },
+        {
+          "dataReferringToDate": "2026-09-01T00:00:00",
+          "antraege": 5987
+        },
+        {
+          "dataReferringToDate": "2025-01-01T00:00:00",
+          "antraege": 193
+        }
+      ]
+    },
+    {
+      "bundesland": "10",
+      "bundeslandName": "Saarland",
+      "antraege": [
+        {
+          "dataReferringToDate": "2024-07-01T00:00:00",
+          "antraege": 146
+        },
+        {
+          "dataReferringToDate": "2025-02-01T00:00:00",
+          "antraege": 186
+        },
+        {
+          "dataReferringToDate": "2024-08-01T00:00:00",
+          "antraege": 156
+        },
+        {
+          "dataReferringToDate": "2026-02-01T00:00:00",
+          "antraege": 199
+        },
+        {
+          "dataReferringToDate": "2025-03-01T00:00:00",
+          "antraege": 212
+        },
+        {
+          "dataReferringToDate": "2026-06-01T00:00:00",
+          "antraege": 181
+        },
+        {
+          "dataReferringToDate": "2024-10-01T00:00:00",
+          "antraege": 170
+        },
+        {
+          "dataReferringToDate": "2024-09-01T00:00:00",
+          "antraege": 143
+        },
+        {
+          "dataReferringToDate": "2024-12-01T00:00:00",
+          "antraege": 149
+        },
+        {
+          "dataReferringToDate": "2024-11-01T00:00:00",
+          "antraege": 150
+        },
+        {
+          "dataReferringToDate": "2025-09-01T00:00:00",
+          "antraege": 122
+        },
+        {
+          "dataReferringToDate": "2024-05-01T00:00:00",
+          "antraege": 22
+        },
+        {
+          "dataReferringToDate": "2025-10-01T00:00:00",
+          "antraege": 176
+        },
+        {
+          "dataReferringToDate": "2026-03-01T00:00:00",
+          "antraege": 216
+        },
+        {
+          "dataReferringToDate": "2025-12-01T00:00:00",
+          "antraege": 168
+        },
+        {
+          "dataReferringToDate": "2025-07-01T00:00:00",
+          "antraege": 195
+        },
+        {
+          "dataReferringToDate": "2026-04-01T00:00:00",
+          "antraege": 132
+        },
+        {
+          "dataReferringToDate": "2026-07-01T00:00:00",
+          "antraege": 217
+        },
+        {
+          "dataReferringToDate": "2025-05-01T00:00:00",
+          "antraege": 171
+        },
+        {
+          "dataReferringToDate": "2025-11-01T00:00:00",
+          "antraege": 222
+        },
+        {
+          "dataReferringToDate": "2026-08-01T00:00:00",
+          "antraege": 238
+        },
+        {
+          "dataReferringToDate": "2024-06-01T00:00:00",
+          "antraege": 70
+        },
+        {
+          "dataReferringToDate": "2025-08-01T00:00:00",
+          "antraege": 101
+        },
+        {
+          "dataReferringToDate": "2025-04-01T00:00:00",
+          "antraege": 179
+        },
+        {
+          "dataReferringToDate": "2026-01-01T00:00:00",
+          "antraege": 248
+        },
+        {
+          "dataReferringToDate": "2026-05-01T00:00:00",
+          "antraege": 201
+        },
+        {
+          "dataReferringToDate": "2025-06-01T00:00:00",
+          "antraege": 174
+        },
+        {
+          "dataReferringToDate": "2026-09-01T00:00:00",
+          "antraege": 210
+        },
+        {
+          "dataReferringToDate": "2025-01-01T00:00:00",
+          "antraege": 241
+        }
+      ]
+    },
+    {
+      "bundesland": "13",
+      "bundeslandName": "Mecklenburg-Vorpommern",
+      "antraege": [
+        {
+          "dataReferringToDate": "2024-07-01T00:00:00",
+          "antraege": 69
+        },
+        {
+          "dataReferringToDate": "2025-02-01T00:00:00",
+          "antraege": 81
+        },
+        {
+          "dataReferringToDate": "2024-08-01T00:00:00",
+          "antraege": 46
+        },
+        {
+          "dataReferringToDate": "2026-02-01T00:00:00",
+          "antraege": 149
+        },
+        {
+          "dataReferringToDate": "2025-03-01T00:00:00",
+          "antraege": 95
+        },
+        {
+          "dataReferringToDate": "2026-06-01T00:00:00",
+          "antraege": 124
+        },
+        {
+          "dataReferringToDate": "2024-10-01T00:00:00",
+          "antraege": 77
+        },
+        {
+          "dataReferringToDate": "2024-09-01T00:00:00",
+          "antraege": 74
+        },
+        {
+          "dataReferringToDate": "2024-12-01T00:00:00",
+          "antraege": 59
+        },
+        {
+          "dataReferringToDate": "2024-11-01T00:00:00",
+          "antraege": 70
+        },
+        {
+          "dataReferringToDate": "2025-09-01T00:00:00",
+          "antraege": 122
+        },
+        {
+          "dataReferringToDate": "2024-05-01T00:00:00",
+          "antraege": 59
+        },
+        {
+          "dataReferringToDate": "2025-10-01T00:00:00",
+          "antraege": 151
+        },
+        {
+          "dataReferringToDate": "2026-03-01T00:00:00",
+          "antraege": 148
+        },
+        {
+          "dataReferringToDate": "2025-12-01T00:00:00",
+          "antraege": 105
+        },
+        {
+          "dataReferringToDate": "2025-07-01T00:00:00",
+          "antraege": 106
+        },
+        {
+          "dataReferringToDate": "2026-04-01T00:00:00",
+          "antraege": 127
+        },
+        {
+          "dataReferringToDate": "2026-07-01T00:00:00",
+          "antraege": 151
+        },
+        {
+          "dataReferringToDate": "2025-05-01T00:00:00",
+          "antraege": 105
+        },
+        {
+          "dataReferringToDate": "2025-11-01T00:00:00",
+          "antraege": 169
+        },
+        {
+          "dataReferringToDate": "2026-08-01T00:00:00",
+          "antraege": 167
+        },
+        {
+          "dataReferringToDate": "2024-06-01T00:00:00",
+          "antraege": 60
+        },
+        {
+          "dataReferringToDate": "2025-08-01T00:00:00",
+          "antraege": 116
+        },
+        {
+          "dataReferringToDate": "2025-04-01T00:00:00",
+          "antraege": 96
+        },
+        {
+          "dataReferringToDate": "2026-01-01T00:00:00",
+          "antraege": 156
+        },
+        {
+          "dataReferringToDate": "2026-05-01T00:00:00",
+          "antraege": 134
+        },
+        {
+          "dataReferringToDate": "2025-06-01T00:00:00",
+          "antraege": 88
+        },
+        {
+          "dataReferringToDate": "2026-09-01T00:00:00",
+          "antraege": 211
+        },
+        {
+          "dataReferringToDate": "2025-01-01T00:00:00",
+          "antraege": 97
+        }
+      ]
+    },
+    {
+      "bundesland": "15",
+      "bundeslandName": "Sachsen-Anhalt",
+      "antraege": [
+        {
+          "dataReferringToDate": "2024-07-01T00:00:00",
+          "antraege": 23
+        },
+        {
+          "dataReferringToDate": "2025-02-01T00:00:00",
+          "antraege": 122
+        },
+        {
+          "dataReferringToDate": "2024-08-01T00:00:00",
+          "antraege": 57
+        },
+        {
+          "dataReferringToDate": "2026-02-01T00:00:00",
+          "antraege": 214
+        },
+        {
+          "dataReferringToDate": "2025-03-01T00:00:00",
+          "antraege": 142
+        },
+        {
+          "dataReferringToDate": "2026-06-01T00:00:00",
+          "antraege": 298
+        },
+        {
+          "dataReferringToDate": "2024-10-01T00:00:00",
+          "antraege": 73
+        },
+        {
+          "dataReferringToDate": "2024-09-01T00:00:00",
+          "antraege": 43
+        },
+        {
+          "dataReferringToDate": "2024-12-01T00:00:00",
+          "antraege": 53
+        },
+        {
+          "dataReferringToDate": "2024-11-01T00:00:00",
+          "antraege": 80
+        },
+        {
+          "dataReferringToDate": "2025-09-01T00:00:00",
+          "antraege": 146
+        },
+        {
+          "dataReferringToDate": "2024-05-01T00:00:00",
+          "antraege": 34
+        },
+        {
+          "dataReferringToDate": "2025-10-01T00:00:00",
+          "antraege": 198
+        },
+        {
+          "dataReferringToDate": "2026-03-01T00:00:00",
+          "antraege": 292
+        },
+        {
+          "dataReferringToDate": "2025-12-01T00:00:00",
+          "antraege": 146
+        },
+        {
+          "dataReferringToDate": "2025-07-01T00:00:00",
+          "antraege": 141
+        },
+        {
+          "dataReferringToDate": "2026-04-01T00:00:00",
+          "antraege": 307
+        },
+        {
+          "dataReferringToDate": "2026-07-01T00:00:00",
+          "antraege": 349
+        },
+        {
+          "dataReferringToDate": "2025-05-01T00:00:00",
+          "antraege": 140
+        },
+        {
+          "dataReferringToDate": "2025-11-01T00:00:00",
+          "antraege": 208
+        },
+        {
+          "dataReferringToDate": "2026-08-01T00:00:00",
+          "antraege": 421
+        },
+        {
+          "dataReferringToDate": "2024-06-01T00:00:00",
+          "antraege": 34
+        },
+        {
+          "dataReferringToDate": "2025-08-01T00:00:00",
+          "antraege": 174
+        },
+        {
+          "dataReferringToDate": "2025-04-01T00:00:00",
+          "antraege": 135
+        },
+        {
+          "dataReferringToDate": "2026-01-01T00:00:00",
+          "antraege": 235
+        },
+        {
+          "dataReferringToDate": "2026-05-01T00:00:00",
+          "antraege": 297
+        },
+        {
+          "dataReferringToDate": "2025-06-01T00:00:00",
+          "antraege": 136
+        },
+        {
+          "dataReferringToDate": "2026-09-01T00:00:00",
+          "antraege": 420
+        },
+        {
+          "dataReferringToDate": "2025-01-01T00:00:00",
+          "antraege": 147
+        }
+      ]
+    }
+  ]
+}

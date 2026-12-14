@@ -1,0 +1,139 @@
+# Archived Plain-Text Snapshot
+# Source URL: https://serviceportal.gemeinsamonline.de/Onlinedienste/Service/Entry?id=WOGEMIZUEA&location=010030000000
+# Captured: 2026-12-14 (CET)
+
+Wohngeld Mietzuschuss Erstantrag - Dienst Einstiegsseite - Serviceportal Gemeinsam-Online
+UISystem Version: v1; ODControls Version: 2.29.224282.355346; Mandant GO;
+Submandant: ; Session Lifetime: 0
+Achtung, Ihre Sitzung läuft bald ab.
+Zu Ihrer Sicherheit melden wir Sie bei längerer Inaktivität
+automatisch ab. Dies geschieht in ca.
+Wählen Sie "Angemeldet bleiben", um fortzufahren,
+oder "Abmelden", um die Sitzung sofort zu beenden.
+Angemeldet bleiben
+Sofort abmelden
+Wollen Sie die Seite wirklich verlassen?
+Nicht gespeicherte Änderungen gehen verloren!
+Seite verlassen
+Auf Seite bleiben
+Wird geladen
+Wird geladen
+Die Datei wird übertragen...
+Wird geladen
+Wird geladen
+Die Datei wird übertragen...
+Hinweis zum Nachreichen von Dokumenten
+Bitte senden Sie nachzureichende Dokumente ausschließlich per Post an Ihre zuständige Wohngeldbehörde. Bitte übersenden Sie dabei nur Unterlagen, die Sie noch nicht digital eingereicht haben. Bitte stellen Sie dafür keinen erneuten Antrag.
+Wohngeld Mietzuschuss Erstantrag
+Sie können Wohngeld als Mieter (Mietzuschuss) erhalten. Hierfür müssen Sie einen Antrag bei Ihrer für Sie zuständigen Wohngeldbehörde stellen. Das Wohngeld wird in der Regel für zwölf Monate bewilligt.
+Hier starten
+Wohngeld Mietzuschuss Erstantrag
+Übersicht
+-
+Welche Voraussetzungen muss ich erfüllen?
+-
+Worauf muss ich sonst noch achten?
+-
+Wie hoch sind die Kosten?
+-
+Wie lange dauert die Bearbeitung durch mich?
+-
+Wie lange dauert die Bearbeitung durch uns?
+-
+Was es sonst noch zu wissen gibt?
+-
+Welche Dokumente und Nachweise werden benötigt?
+-
+Nachreichen von Dokumenten
+-
+Wer kann mir helfen?
+-
+Fragen zum Thema Hilfe & Datenschutz
+Welche Voraussetzungen muss ich erfüllen?
+Zur Nutzung dieses Dienstes benötigen Sie ein Nutzerkonto.
+In Mecklenburg-Vorpommern ist für die Authentifizierung mit der eID die Anmeldung über das Servicekonto Plus notwendig. Sie können aber das Einfache Servicekonto verwenden, wenn Sie die Unterschrift-Seite im Online-Dienst ausgefüllt an die Wohngeldstelle zurücksenden.
+Worauf muss ich sonst noch achten?
+Um Wohngeld zu erhalten müssen Sie bestimmte Voraussetzungen erfüllen.
+Bitte beachten Sie unser Hilfedokument „Wohngeld: Häufig gestellte Fragen und Erläuterungen“ weiter unten auf dieser Seite.
+Bitte halten Sie wichtige Dokumente zum Hochladen bereit.
+Keinen Anspruch auf Wohngeld hat/haben
+Wer Bürgergeld erhält.
+Wer Grundsicherung im Alter oder bei Erwerbsminderung erhält.
+Wer Hilfe zum Lebensunterhalt oder eine andere Transferleistung erhält, bei deren Berechnung Kosten der Unterkunft berücksichtigt worden sind.
+Alleinstehende Studenten, die dem Grunde nach einen BAföG-Anspruch haben. Dies gilt auch, wenn der BAföG-Antrag allein aufgrund des Einkommens der Eltern oder des eigenen Einkommens abgelehnt wurde.
+Alleinstehende Auszubildende mit einem Anspruch auf Berufsausbildungsbeihilfe (BAB).
+Wie hoch sind die Kosten?
+Es fallen keine Gebühren an.
+Wie lange dauert die Bearbeitung durch mich?
+Ca. 60 Minuten.
+Bitte suchen Sie sich vor Antragstellung alle Einnahmen und Ausgaben zu Ihrer Person bzw. Familie heraus und halten Sie diese zum Hochladen bereit. Im Abschnitt 'Welche Dokumente und Nachweise werden benötigt?' weiter unten sind diese aufgelistet.
+Eine Unterbrechung der Bearbeitung ist möglich. Ihre Antragsdaten können zwischengespeichert werden.
+Wie lange dauert die Bearbeitung durch uns?
+Hinweise zu den durchschnittlichen Bearbeitungszeiten entnehmen Sie bitte den Informationsangeboten der zuständigen Wohngeldbehörden.
+Was es sonst noch zu wissen gibt?
+Unverbindlicher Wohngeldrechner Bund
+Erklärung zur Barrierefreiheit
+Wohngeld: Häufig gestellte Fragen und Erläuterungen
+Erklärung in Leichter Sprache
+Erklärung in Gebärdensprache
+Welche Dokumente und Nachweise werden benötigt?
+Ausweisdokumente von allen Haushaltsmitgliedern
+Nachweis über Ihr Aufenthaltsrecht
+Falls Sie in einem Staat der Europäischen Union (EU) angehören, genügt in der Regel die Kopie Ihres Ausweisdokumentes. Falls Sie in einem nichteuropäischen Staat (Drittstaat) angehören, benötigen Sie einen Nachweis über Ihren Aufenthaltstitel, z.B. eine Aufenthalts-Erlaubnis oder eine Aufenthalts-Gestattung
+Ihren Mietvertrag und ergänzende Vereinbarungen mit dem Vermieter, falls es solche gibt
+Nachweise über Ihre Mietzahlungen für die letzten drei Monate (Quittungen oder Kontoauszüge)
+Nachweise über Transferleistungen von allen Haushaltsmitgliedern
+z.B.:
+Bescheid über Arbeitslosengeld oder Bürgergeld
+Bescheid über Grundsicherung mit Berechnungsbogen
+Bescheid über Unterhaltsvorauszahlung vom Jugendamt
+Einkommensnachweise für alle Haushaltsmitglieder (z.B.: Gehaltsbescheinigungen, Rentenbescheide)
+Nachweis über Werbungskosten, Schwerbehinderung und Pflegegrad
+Nachreichen von Dokumenten
+Bitte senden Sie nachzureichende Dokumente ausschließlich per Post an Ihre zuständige Wohngeldbehörde. Bitte übersenden Sie dabei nur Unterlagen, die Sie noch nicht digital eingereicht haben. Bitte stellen Sie dafür keinen erneuten Antrag.
+Wer kann mir helfen?
+Hilfe für Antragstellende aus
+Brandenburg:
+Bitte wenden Sie sich an Ihre Wohngeldstelle
+Bremen:
+E-Mail:
+Wohngeld@bau.bremen.de
+Telefon:
+115 (Behördennummer)
+Hamburg:
+Telefon:
+Technischer Support Onlinedienst 040 / 4 28 28 - 44 44 (Mo.-Fr. 08:00 – 16:00 Uhr)
+Wohngeld-Hotline 040 / 4 28 28 - 60 00 (Mo.-Fr. 8.00 – 16.00 Uhr)
+E-Mail:
+hilfe@service.hamburg.de
+Hessen:
+Bitte wenden Sie sich an Ihre Wohngeldstelle
+Mecklenburg-Vorpommern:
+Telefon:
+115 (Behördennummer)
+Niedersachsen:
+Bitte wenden Sie sich an Ihre Wohngeldstelle
+Nordrhein-Westfalen:
+Bitte wenden Sie sich an Ihre Wohngeldstelle
+Rheinland-Pfalz:
+Bitte wenden Sie sich an Ihre Wohngeldstelle
+Saarland:
+Bitte wenden Sie sich an Ihre Wohngeldstelle
+Sachsen-Anhalt:
+Bitte wenden Sie sich an Ihre Wohngeldstelle
+Schleswig-Holstein:
+Telefon:
+115
+(Behördennummer)
+Email:
+Bitte wenden Sie sich an Ihre Wohngeldstelle
+Fragen zum Thema Hilfe & Datenschutz
+Hier finden Sie weiterführende Hilfe zu diesem Online-Dienst.
+Hilfe
+Hier finden Sie Informationen zum Datenschutz.
+Datenschutz
+Sie verwenden einen veralteten Browser.
+Um den vollen Funktionsumfang dieses Portals nutzen zu können, empfehlen wir Ihnen, einen aktuellen Browser zu verwenden.
+Den vollen Funktionsumfang des Portals können Sie mit folgenden Browsern nutzen:
+Google Chrome, Firefox, Edge
+Ok

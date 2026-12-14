@@ -89,3 +89,13 @@
    - Standardized all remaining German prose/labels across all docs into English.
 
 *(All open follow-up tasks and optional visual checks are tracked in [docs/01-hackathon-brief.md](file:///Users/ppzahnder/Git/techdevprojekt/docs/01-hackathon-brief.md).)*
+
+---
+
+## Phase 5: Political-Science Literature Expansion & Reproducible Evidence Archive (2026-12-14, ~19:25–19:45 CET)
+
+1. **Political-Science & Welfare-State Literature Review (`search_web`):** Grounded `docs/03-personas-and-pain-points.md` in peer-reviewed political-science and public-administration frameworks (Herd & Moynihan, 2018; Christensen et al., 2020; Soss & Moynihan, 2014; Bovens & Zouridis, 2002; Schou & Pors, 2019; Eubanks, 2018; Alston, 2019 UN `A/74/493`; Initiative D21 & TUM, 2024/2025; OECD, 2022) and logged all full citations in `docs/10-references-and-sources.md`.
+2. **In-Repo Reproducible Evidence Package (`evidence/`):**
+   - Archived 5 Dashboard REST API v2 JSON responses (`EV-10`–`EV-14`) and 3 plain-text portal snapshots (`EV-15`–`EV-17`) into `evidence/snapshots/` with SHA-256 checksums.
+   - Captured 9 targeted desktop/mobile PNG screenshots (`EV-01`–`EV-09`) via `/browser` covering Sozialplattform PLZs (`80331`, `40213`), Munich info + IntelliForm + SSO, and Lübeck `375px` mobile + SH EfA (`gemeinsamonline.de`), saving them in `evidence/screenshots/` and indexing all 17 artifacts in [evidence/README.md](file:///Users/ppzahnder/Git/techdevprojekt/evidence/README.md).
+   - Linked every empirical finding in `docs/05-portal-benchmark-and-ux.md` and `docs/06-efa-schleswig-holstein-and-bavaria.md` to its `EV-XX` artifact and checked off completed TODOs in `docs/01-hackathon-brief.md`.
